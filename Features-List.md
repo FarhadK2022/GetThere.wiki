@@ -1,5 +1,7 @@
 GetThere, a Turo clone, is a website for users to share vehicles for whatever journey they need one for!
 
+# Core Features
+
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
@@ -22,6 +24,8 @@ GetThere, a Turo clone, is a website for users to share vehicles for whatever jo
 * Logged in users can change a Review.
 * Logged in users can delete a Review.
 * All users, and unregistered visitors, can view all Reviews for a Vehicle.
+
+#Future Features
 
 ## 4. Bookings
 
