@@ -36,7 +36,7 @@
 
 * As a logged in or logged out user, I want to be able view all Reviews for a Vehicle, including each review rating and the rating for the Vehicle to help inform my decision.
 
-## Updating Questions:
+## Updating Reviews:
 
 * As a logged in user, I want to be able to edit my Review.
 
@@ -44,7 +44,7 @@
 
 * So that I can fix any errors I make in my Review.
 
-## Deleting Questions:
+## Deleting Reviews:
 
 * As a logged in user, I want to be able to delete my Review.
 
