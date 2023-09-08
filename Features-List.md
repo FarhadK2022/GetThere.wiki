@@ -25,8 +25,6 @@ GetThere, a Turo clone, is a website for users to share vehicles for whatever jo
 * Logged in users can delete a Review.
 * All users, and unregistered visitors, can view all Reviews for a Vehicle.
 
-# Future Features
-
 ## 4. Bookings
 
 * Logged in users can create a Booking.
@@ -34,12 +32,15 @@ GetThere, a Turo clone, is a website for users to share vehicles for whatever jo
 * Logged in users can cancel a Booking.
 * All users, and unregistered visitors, can see the availability of bookings on a calendar.
 
-## 5. Search Bar
+## 5. GoogleMaps API
+* All users, and unregistered visitors, can use the Google API to find vehicles near them or anywhere in the United States.
+* All users, and unregistered visitors, can change or remove the location inputted into the locator.
+
+# Future Features
+
+## 6. Search Bar
 
 * All users, and unregistered visitors, can use the Search Bar to find a Vehicle.
 * All users, and unregistered visitors, can change and remove their Search parameters.
 * All users, and unregistered visitors, can view the Vehicles returned by their Search parameters.
 
-## 6. Google API
-* All users, and unregistered visitors, can use the Google API to find vehicles near them or anywhere in the United States.
-* All users, and unregistered visitors, can change or remove the location inputted into the locator.
